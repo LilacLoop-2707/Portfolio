@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyond-2D — Case Study | Nehal Vyas Portfolio</title>
+  <meta name="description" content="Technical case study of Beyond-2D: An AI-powered web application converting 2D architectural floor plans into interactive 3D environments using Next.js 15, React Three Fiber, and Gemma API.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <div id="cursor-spotlight" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" role="banner">
+    <div class="container nav-container">
+      <a href="../index.html#home" class="nav-brand" aria-label="Home">
+        <span class="brand-dot"></span>
+        <span>Nehal Vyas</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+          <li><a href="../index.html#sai-contributions" class="nav-link">S&amp;AI Contributions</a></li>
+          <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+          <li><a href="../index.html#education" class="nav-link">Education &amp; Achievements</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle light or dark theme" title="Toggle Theme"></button>
+        <button class="mobile-nav-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <a href="../index.html#about" class="nav-link">About</a>
+    <a href="../index.html#skills" class="nav-link">Skills</a>
+    <a href="../index.html#sai-contributions" class="nav-link">S&amp;AI Contributions</a>
+    <a href="../index.html#projects" class="nav-link">Projects</a>
+    <a href="../index.html#education" class="nav-link">Education &amp; Achievements</a>
+    <a href="../index.html#contact" class="nav-link">Contact</a>
+  </div>
+
+  <main id="main-content">
+    <header class="project-detail-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="project-nav-back">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back to All Projects</span>
+        </a>
+
+        <div class="project-detail-meta">
+          <span class="project-detail-category">Next.js 15 • Three.js • Gemma API</span>
+          <span aria-hidden="true">•</span>
+          <span>Year: 2026</span>
+          <span aria-hidden="true">•</span>
+          <span>Hacktoberfest / MLH Project</span>
+        </div>
+
+        <h1 class="project-detail-title">Beyond-2D — AI Floor Plan to 3D Converter</h1>
+
+        <p class="project-detail-lead">
+          An AI-powered web application that converts architectural 2D floor plans into interactive 3D spatial environments with ambient day/night lighting and Blender-compatible GLB export.
+        </p>
+      </div>
+    </header>
+
+    <div class="project-detail-body">
+      <div class="container detail-layout-grid">
+        <article class="detail-content-column">
+          <!-- Problem Statement -->
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Problem Statement</h2>
+            <p class="detail-paragraph">
+              Traditional architectural visualization requires exporting 2D CAD drawings and manually re-extruding geometry, walls, and openings inside software like Blender, 3ds Max, or AutoCAD. This manual modeling pipeline is time-consuming, expensive for prospective homeowners and real estate clients, and inaccessible to non-technical stakeholders who struggle to interpret flat blueprints.
+            </p>
+            <p class="detail-paragraph">
+              Beyond-2D addresses this barrier by providing an automated, browser-accessible conversion tool that parses floor plan images through the Google Gemma API, synthesizes procedural 3D models in real time, and renders interactive virtual walkthroughs directly on the web.
+            </p>
+          </section>
+
+          <!-- Solution Architecture -->
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Solution Architecture</h2>
+            <p class="detail-paragraph">
+              The application architecture couples modern server-rendered React components with client-side WebGL rendering pipelines:
+            </p>
+            <p class="detail-paragraph">
+              <strong>1. Ingestion &amp; Image Preprocessing:</strong> Users upload raster floor plan images (PNG/JPEG). The frontend handles preview rendering and transmits the payload to backend analysis endpoints.<br>
+              <strong>2. Gemma API Spatial Extraction:</strong> The image is analyzed using the Gemma multimodal API to identify room boundaries, wall partitions, doors, windows, and spatial labels.<br>
+              <strong>3. Procedural Three.js Scene Construction:</strong> The extracted vector coordinates are passed to React Three Fiber and Drei components to dynamically construct wall meshes, floors, and openings.<br>
+              <strong>4. Interactive Walkthrough &amp; GLB Exporter:</strong> Users inspect the model with orbital camera controls, toggle real-time directional sunlight (Day/Night modes), and export complete scene geometries as <code>.glb</code> assets for further editing in Blender.
+            </p>
+          </section>
+
+          <!-- Visual Architecture Showcase -->
+          <div class="detail-visual-showcase" aria-label="Beyond-2D System Architecture Diagram">
+            <svg viewBox="0 0 680 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="20" y="20" width="640" height="190" rx="8" fill="#151518" stroke="#D6BD91" stroke-width="1" stroke-opacity="0.3"/>
+              
+              <!-- Pipeline Stages -->
+              <rect x="45" y="60" width="125" height="75" rx="4" fill="#1C1B20" stroke="#D6BD91" stroke-width="1.2"/>
+              <text x="107" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">1. 2D Blueprint</text>
+              <text x="107" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">PNG / JPEG Upload</text>
+
+              <rect x="205" y="60" width="130" height="75" rx="4" fill="#481B2A" stroke="#D6BD91" stroke-width="1.2"/>
+              <text x="270" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">2. Gemma API</text>
+              <text x="270" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">Spatial Vectorization</text>
+
+              <rect x="370" y="60" width="135" height="75" rx="4" fill="#1C1B20" stroke="#682C40" stroke-width="1.2"/>
+              <text x="437" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">3. R3F Canvas</text>
+              <text x="437" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">3D Scene Extrusion</text>
+
+              <rect x="535" y="60" width="115" height="75" rx="4" fill="#1C1B20" stroke="#D6BD91" stroke-width="1.2"/>
+              <text x="592" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">4. GLB Export</text>
+              <text x="592" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">Blender Ready</text>
+
+              <!-- Flow arrows -->
+              <line x1="170" y1="97" x2="205" y2="97" stroke="#D6BD91" stroke-width="1.5"/>
+              <line x1="335" y1="97" x2="370" y2="97" stroke="#D6BD91" stroke-width="1.5"/>
+              <line x1="505" y1="97" x2="535" y2="97" stroke="#D6BD91" stroke-width="1.5"/>
+
+              <text x="340" y="175" fill="#D6BD91" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">BEYOND-2D CLIENT-SERVER EXTRACTION &amp; WebGL WORKFLOW</text>
+            </svg>
+            <span class="visual-caption">Architectural flow: Floor plan vectorization through Gemma API to WebGL 3D mesh synthesis.</span>
+          </div>
+
+          <!-- Individual Contribution -->
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Individual Contribution</h2>
+            <p class="detail-paragraph">
+              As part of the development team during Hacktoberfest / MLH, my primary responsibility was <strong>frontend engineering and user interface development</strong>:
+            </p>
+            <p class="detail-paragraph">
+              • Developed the responsive application layout and navigation structure using Next.js 15 and Tailwind CSS.<br>
+              • Built user-facing controls for toggling Day and Night lighting modes, camera perspective toggles, and modal dialogs.<br>
+              • Implemented clean visual hierarchy and transition animations with Framer Motion to make 3D viewport interactions intuitive.<br>
+              • Collaborated on integrating the WebGL canvas container and testing responsive behavior across diverse device viewports.
+            </p>
+          </section>
+
+          <!-- Key Learnings & Outcomes -->
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Technical Outcomes &amp; Impact</h2>
+            <p class="detail-paragraph">
+              Building Beyond-2D provided valuable hands-on experience in coordinating modern full-stack TypeScript tooling with 3D graphics libraries (React Three Fiber/Drei). The project demonstrated how emerging multimodal vision-language models can bridge the gap between static design blueprints and interactive spatial computing.
+            </p>
+          </section>
+        </article>
+
+        <!-- Sidebar -->
+        <aside class="detail-sidebar">
+          <div class="sidebar-panel">
+            <h3 class="sidebar-panel-title">Technologies Used</h3>
+            <div class="tech-tags-flex">
+              <span class="tech-tag">Next.js 15</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">React Three Fiber</span>
+              <span class="tech-tag">Three.js / Drei</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">Framer Motion</span>
+              <span class="tech-tag">Gemma API</span>
+              <span class="tech-tag">Vercel Deployment</span>
+            </div>
+          </div>
+
+          <div class="sidebar-panel">
+            <h3 class="sidebar-panel-title">Verification &amp; Deployment Links</h3>
+            <div class="project-links-stack">
+              <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-action-link project-action-primary">
+                <span>Open Live Deployment</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+
+              <a href="https://www.linkedin.com/posts/nehal-vyas-a16090448_hacktoberfest-newtonschooloftechnology-adypu-activity-7533037206999871488-daz3/" target="_blank" rel="noopener noreferrer" class="project-action-link project-action-secondary">
+                <span>LinkedIn Verification Post</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+
+              <a href="https://www.mlh.com/projects/01a17072-b5f8-3fad-9f46-f6ec8676d162/invites/view/wsva-830Aqea9R-BKei45VQKeTBzCXqUiXqHprFVBcc" target="_blank" rel="noopener noreferrer" class="project-action-link project-action-secondary">
+                <span>MLH Project Invite Record</span>
+              </a>
+
+              <a href="https://github.com/LilacLoop-2707" target="_blank" rel="noopener noreferrer" class="project-action-link project-action-secondary">
+                <span>Author GitHub Profile</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Pagination -->
+      <div class="container">
+        <nav class="project-pagination-bar" aria-label="Project Navigation">
+          <a href="personal-portfolio.html" class="pagination-item prev">
+            <span class="pagination-label">← Previous Project</span>
+            <span class="pagination-title">Personal Developer Portfolio</span>
+          </a>
+
+          <a href="orbit.html" class="pagination-item next">
+            <span class="pagination-label">Next Project →</span>
+            <span class="pagination-title">Orbit — AI Occupancy Monitor</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-philosophy">"Simple in appearance. Strong in identity. Memorable in experience."</p>
+        <p class="footer-copy">Designed &amp; Built by <strong>Nehal Vyas</strong> • B.Tech CSE (AI/ML) • 2026</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html#home" class="footer-link">Home</a>
+        <a href="../index.html#projects" class="footer-link">Projects</a>
+        <a href="../index.html#contact" class="footer-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Scroll back to top of page" title="Back to Top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="../script.js"></script>
+</body>
+</html>

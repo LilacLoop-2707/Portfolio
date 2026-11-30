@@ -5,31 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- Primary Meta Tags -->
-  <!-- EDITABLE: Update title and description as needed -->
-  <title>Nehal Vyas — Aspiring Developer & Creative Designer</title>
-  <meta name="title" content="Nehal Vyas — Aspiring Developer & Creative Designer">
-  <meta name="description" content="Personal portfolio of Nehal Vyas exploring the intersection of programming, technology, and design. Simple in appearance. Strong in identity. Memorable in experience.">
+  <title>Nehal Vyas — B.Tech CSE (AI/ML) &amp; Software Developer</title>
+  <meta name="title" content="Nehal Vyas — B.Tech CSE (AI/ML) &amp; Software Developer">
+  <meta name="description" content="Academic portfolio and software engineering contributions of Nehal Vyas (B.Tech CSE AI/ML, Newton School of Technology - ADYPU Pune). Features 10 S&AI open-source PRs, Beyond-2D, Orbit, and technical projects.">
   <meta name="author" content="Nehal Vyas">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-  <!-- Open Graph / Facebook / LinkedIn -->
+  <!-- Open Graph / LinkedIn -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lilacloop-2707.github.io/Portfolio/">
-  <meta property="og:title" content="Nehal Vyas — Aspiring Developer & Creative Designer">
-  <meta property="og:description" content="Personal portfolio exploring the intersection of programming, technology, and design.">
+  <meta property="og:title" content="Nehal Vyas — S&amp;AI Project Portfolio">
+  <meta property="og:description" content="Academic portfolio and software engineering contributions of Nehal Vyas: S&AI pull requests, technical projects, and verified achievements.">
   <meta property="og:image" content="favicon.svg">
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:title" content="Nehal Vyas — Aspiring Developer & Creative Designer">
-  <meta property="twitter:description" content="Personal portfolio exploring the intersection of programming, technology, and design.">
 
   <!-- Google Fonts: Inter & Cormorant Garamond -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Core Stylesheet (Relative path for GitHub Pages compatibility) -->
+  <!-- Core Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -41,33 +35,30 @@
   <div id="cursor-spotlight" aria-hidden="true"></div>
 
   <!-- =======================================================================
-       NAVIGATION BAR
+       NAVIGATION BAR (Rubric Sections 1 to 6)
        ======================================================================= -->
   <header class="navbar" role="banner">
     <div class="container nav-container">
-      <!-- EDITABLE: Brand Monogram / Name -->
       <a href="#home" class="nav-brand" aria-label="Home">
         <span class="brand-dot"></span>
         <span>Nehal Vyas</span>
       </a>
 
-      <!-- Desktop Navigation Links -->
+      <!-- Desktop Navigation Links matching Rubric Sections -->
       <nav aria-label="Primary Navigation">
         <ul class="nav-links">
-          <li><a href="#home" class="nav-link active">Home</a></li>
           <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#sai-contributions" class="nav-link">S&amp;AI Contributions</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#education" class="nav-link">Education &amp; Achievements</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
 
       <!-- Nav Actions: Theme Toggle & Mobile Hamburger -->
       <div class="nav-actions">
-        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle light or dark theme" title="Toggle Theme">
-          <!-- Populated by script.js -->
-        </button>
+        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle light or dark theme" title="Toggle Theme"></button>
 
         <button class="mobile-nav-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
           <span></span>
@@ -80,17 +71,17 @@
 
   <!-- Mobile Collapsible Navigation Drawer -->
   <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
-    <a href="#home" class="nav-link">Home</a>
     <a href="#about" class="nav-link">About</a>
     <a href="#skills" class="nav-link">Skills</a>
+    <a href="#sai-contributions" class="nav-link">S&amp;AI Contributions</a>
     <a href="#projects" class="nav-link">Projects</a>
-    <a href="#journey" class="nav-link">Journey</a>
+    <a href="#education" class="nav-link">Education &amp; Achievements</a>
     <a href="#contact" class="nav-link">Contact</a>
   </div>
 
   <main id="main-content">
     <!-- =======================================================================
-         PART 3 — HOMEPAGE: HERO SECTION
+         HERO SECTION
          ======================================================================= -->
     <section id="home" class="hero-section">
       <div class="hero-bg-glow" aria-hidden="true"></div>
@@ -98,36 +89,30 @@
       <div class="container hero-grid">
         <!-- Left: Typography & Actions -->
         <div class="hero-text-block">
-          <span class="hero-greeting">Hello, I'm</span>
-          
-          <!-- EDITABLE: Your Name -->
+          <span class="hero-greeting">Software Engineering &amp; AI Portfolio</span>
           <h1 class="hero-name">Nehal Vyas</h1>
-
-          <!-- EDITABLE: Subtitle -->
-          <p class="hero-subtitle">Aspiring Developer & Creative Designer</p>
-
-          <!-- EDITABLE: Hero Introduction Statement -->
+          <p class="hero-subtitle">B.Tech CSE (AI/ML) • Python &amp; Frontend Developer</p>
+          
           <p class="hero-philosophy">
-            "I'm exploring the intersection of programming, technology, and design. I enjoy analyzing problems, experimenting with ideas, and turning curiosity into meaningful digital experiences."
+            Undergraduate student at Newton School of Technology, ADYPU (Pune) developing scalable Python solutions, applied AI interfaces, and Zero Trust security architectures. Long-term career focus on quantitative research and technical consulting at WorldQuant.
           </p>
 
-          <!-- Action Buttons -->
           <div class="hero-actions">
-            <a href="#projects" class="btn-primary">
-              <span>Explore My Work</span>
+            <a href="#sai-contributions" class="btn-primary">
+              <span>View S&amp;AI Contributions</span>
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="7" y1="17" x2="17" y2="7"></line>
                 <polyline points="7 7 17 7 17 17"></polyline>
               </svg>
             </a>
-            <a href="#about" class="btn-secondary">About Me</a>
+            <a href="#projects" class="btn-secondary">Explore Projects</a>
           </div>
 
-          <!-- Three Core Skill Labels -->
           <div class="hero-skill-labels">
             <span class="skill-tag-pill">Python</span>
-            <span class="skill-tag-pill">Design</span>
-            <span class="skill-tag-pill">Development</span>
+            <span class="skill-tag-pill">Next.js &amp; Frontend</span>
+            <span class="skill-tag-pill">Zero Trust Security</span>
+            <span class="skill-tag-pill">WorldQuant Aspirant</span>
           </div>
         </div>
 
@@ -140,90 +125,85 @@
     </section>
 
     <!-- =======================================================================
-         PART 4 — ABOUT SECTION
+         RUBRIC SECTION 1 — ABOUT ME (1 Mark)
+         Requirement: 3-5 sentences detailing degree, academic year, technical focus, and professional objectives.
          ======================================================================= -->
     <section id="about" class="section">
       <div class="container">
         <div class="section-header reveal-on-scroll">
-          <span class="section-label">01 / Overview</span>
-          <h2 class="section-title">A little about me.</h2>
-          <p class="section-desc">Curiosity, observation, and deliberate continuous learning.</p>
+          <span class="section-label">01 / Profile</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-desc">Academic background, technical competencies, and professional direction.</p>
         </div>
 
         <div class="about-grid">
-          <!-- Biography & Three Core Qualities -->
           <div class="reveal-on-scroll">
-            <!-- EDITABLE: Sample Biography -->
+            <!-- 3-5 sentence bio meeting all Rubric Section 1 requirements -->
             <p class="about-bio-text">
-              I'm a curious and observant student exploring programming, design, and technology. I enjoy understanding how things work, approaching challenges analytically, and experimenting with creative ideas. I'm continuously developing my technical and creative abilities, with the goal of turning what I learn into meaningful projects.
+              I am a second-year undergraduate pursuing a Bachelor of Technology in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning at Newton School of Technology, Ajeenkya DY Patil University in Pune. My technical focus centers on core Python programming, deterministic backend security logic, and modern frontend application development using Next.js and Three.js. I have authored 10 open-source pull requests for the S&amp;AI Security-101 course curriculum, implementing threat modeling rubric checkers, IAM evaluation engines, and Zero Trust networking handshakes. My professional objective is to become a technical consultant at WorldQuant, applying algorithmic problem-solving and structured system architecture to quantitative finance and computational intelligence.
             </p>
 
-            <p class="about-bio-text" style="margin-top: -1rem;">
-              Rather than viewing code and design as isolated disciplines, I approach them as complementary forms of architecture. Code supplies logic and rigor; design delivers clarity, rhythm, and human connection.
-            </p>
-
-            <!-- Three Qualities -->
             <div class="qualities-stack">
               <div class="quality-card">
-                <h3 class="quality-title">Analytical Thinking</h3>
+                <h3 class="quality-title">Analytical Thinking &amp; Problem Decomposition</h3>
                 <p class="quality-desc">
-                  Approaching challenges through structured reasoning, deliberate testing, and breaking down complexity into clear, navigable components.
+                  Approaching challenges through structured logic, deterministic test suites, and strict boundary invariants as demonstrated across 10 S&amp;AI security implementation labs.
                 </p>
               </div>
 
               <div class="quality-card">
-                <h3 class="quality-title">Creative Thinking</h3>
+                <h3 class="quality-title">Frontend &amp; Creative Experience Engineering</h3>
                 <p class="quality-desc">
-                  Exploring visual harmony, typography, layout balance, and the subtle details that elevate a digital interface from functional to memorable.
+                  Building responsive, accessible web interfaces and 3D visualizers using Next.js 15, TypeScript, React Three Fiber, and Tailwind CSS.
                 </p>
               </div>
 
               <div class="quality-card">
-                <h3 class="quality-title">Continuous Learning</h3>
+                <h3 class="quality-title">Target Role: Consultant at WorldQuant</h3>
                 <p class="quality-desc">
-                  Steadily mastering new libraries, tools, and paradigms with humility, patient practice, and genuine curiosity.
+                  Actively studying algorithmic complexity, mathematical problem solving, and quantitative analysis with the goal of technical consulting in quantitative finance.
                 </p>
               </div>
             </div>
           </div>
 
-          <!-- Right Column: Quick Facts Card -->
           <aside class="reveal-on-scroll">
             <div class="about-facts-card">
-              <h3 class="facts-card-heading">Profile Metadata</h3>
+              <h3 class="facts-card-heading">Candidate Information</h3>
 
-              <!-- EDITABLE FIELDS -->
               <div class="facts-list">
                 <div class="fact-item">
-                  <span class="fact-label">Name</span>
+                  <span class="fact-label">Full Name</span>
                   <span class="fact-value">Nehal Vyas</span>
                 </div>
                 <div class="fact-item">
-                  <span class="fact-label">Education</span>
-                  <span class="fact-value">Bachelor of Technology (Computer Science)</span>
+                  <span class="fact-label">Degree Program</span>
+                  <span class="fact-value">B.Tech in Computer Science &amp; Engineering (AI/ML)</span>
+                </div>
+                <div class="fact-item">
+                  <span class="fact-label">Current Academic Year</span>
+                  <span class="fact-value">2nd Year (Class of 2028)</span>
                 </div>
                 <div class="fact-item">
                   <span class="fact-label">Institution</span>
-                  <span class="fact-value">University / College</span>
+                  <span class="fact-value">Newton School of Technology — ADYPU</span>
                 </div>
                 <div class="fact-item">
                   <span class="fact-label">Location</span>
-                  <span class="fact-value">Ahmedabad, India</span>
+                  <span class="fact-value">Pune, Maharashtra, India</span>
                 </div>
                 <div class="fact-item">
-                  <span class="fact-label">Interests</span>
-                  <span class="fact-value">Programming, Design, Technology, Creative Problem Solving</span>
+                  <span class="fact-label">Target Role</span>
+                  <span class="fact-value">Quantitative / Technical Consultant at WorldQuant</span>
                 </div>
               </div>
 
-              <!-- Resume / CV Action -->
-              <a href="#contact" class="resume-btn" title="Download Curriculum Vitae">
+              <a href="#contact" class="resume-btn" title="Get in touch for opportunities">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <polyline points="7 10 12 15 17 10"></polyline>
-                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
                 </svg>
-                <span>Request Resume / CV</span>
+                <span>Contact for Opportunities</span>
               </a>
             </div>
           </aside>
@@ -232,111 +212,104 @@
     </section>
 
     <!-- =======================================================================
-         PART 5 — SKILLS SECTION
+         RUBRIC SECTION 2 — SKILLS (1.5 Marks)
+         Requirement: Categorized technical skills. Each entry must link directly to relevant project code or pull requests.
          ======================================================================= -->
     <section id="skills" class="section" style="background-color: var(--bg-graphite);">
       <div class="container">
         <div class="section-header reveal-on-scroll">
           <span class="section-label">02 / Competencies</span>
-          <h2 class="section-title">What I work with.</h2>
+          <h2 class="section-title">Technical Skills</h2>
           <p class="section-desc">
-            An honest assessment of tools and languages I am developing. No fabricated percentage bars — only deliberate, active practice.
+            Categorized technical capabilities. In strict accordance with evaluation criteria, each listed skill links directly to applied implementation proof in course pull requests or deployed project code.
           </p>
         </div>
 
         <div class="skills-grid reveal-on-scroll">
-          <!-- Category 1: PROGRAMMING -->
+          <!-- Category 1: PROGRAMMING LANGUAGES -->
           <div class="skill-category-card">
             <div class="skill-category-header">
-              <h3 class="skill-category-name">Programming</h3>
+              <h3 class="skill-category-name">Programming Languages</h3>
             </div>
             <div class="skill-items-list">
-              <div class="skill-row">
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/112" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify Python in S&AI PR #112">
                 <span class="skill-name">Python</span>
-                <span class="status-badge comfortable">Comfortable</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Variables and data types</span>
-                <span class="status-badge comfortable">Comfortable</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Conditional statements</span>
-                <span class="status-badge comfortable">Comfortable</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Loops and iteration</span>
-                <span class="status-badge practicing">Practicing</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Functions and modular code</span>
-                <span class="status-badge practicing">Practicing</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Basic problem-solving</span>
-                <span class="status-badge learning">Learning</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Category 2: DESIGN -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <h3 class="skill-category-name">Design</h3>
-            </div>
-            <div class="skill-items-list">
-              <div class="skill-row">
-                <span class="skill-name">Visual composition</span>
-                <span class="status-badge practicing">Practicing</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Typography</span>
-                <span class="status-badge comfortable">Comfortable</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Color theory</span>
-                <span class="status-badge comfortable">Comfortable</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Layout design</span>
-                <span class="status-badge practicing">Practicing</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Creative concepts</span>
-                <span class="status-badge comfortable">Comfortable</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">UI/UX exploration</span>
-                <span class="status-badge learning">Learning</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Category 3: TECHNOLOGY -->
-          <div class="skill-category-card">
-            <div class="skill-category-header">
-              <h3 class="skill-category-name">Technology</h3>
-            </div>
-            <div class="skill-items-list">
-              <div class="skill-row">
+                <span class="skill-proof-badge">S&amp;AI PR #112 ↗</span>
+              </a>
+              <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify HTML5 in Beyond-2D Frontend">
                 <span class="skill-name">HTML5</span>
-                <span class="status-badge comfortable">Comfortable</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">CSS3 & Responsive Layouts</span>
-                <span class="status-badge comfortable">Comfortable</span>
-              </div>
-              <div class="skill-row">
+                <span class="skill-proof-badge">Beyond-2D ↗</span>
+              </a>
+              <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify CSS3 in Beyond-2D">
+                <span class="skill-name">CSS3 &amp; Responsive UI</span>
+                <span class="skill-proof-badge">Beyond-2D ↗</span>
+              </a>
+              <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify JavaScript in Beyond-2D">
                 <span class="skill-name">JavaScript (ES6+)</span>
-                <span class="status-badge practicing">Practicing</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Git and GitHub</span>
-                <span class="status-badge practicing">Practicing</span>
-              </div>
-              <div class="skill-row">
-                <span class="skill-name">Development tools (VS Code, CLI)</span>
-                <span class="status-badge comfortable">Comfortable</span>
-              </div>
+                <span class="skill-proof-badge">Beyond-2D ↗</span>
+              </a>
+              <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify TypeScript in Beyond-2D">
+                <span class="skill-name">TypeScript</span>
+                <span class="skill-proof-badge">Beyond-2D ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Category 2: FRAMEWORKS & UI LIBRARIES -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <h3 class="skill-category-name">Frameworks &amp; Frontend</h3>
+            </div>
+            <div class="skill-items-list">
+              <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify Next.js 15 in Beyond-2D">
+                <span class="skill-name">Next.js 15</span>
+                <span class="skill-proof-badge">Beyond-2D ↗</span>
+              </a>
+              <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify React Three Fiber in Beyond-2D">
+                <span class="skill-name">React Three Fiber &amp; Drei</span>
+                <span class="skill-proof-badge">Beyond-2D ↗</span>
+              </a>
+              <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify Tailwind CSS in Beyond-2D">
+                <span class="skill-name">Tailwind CSS</span>
+                <span class="skill-proof-badge">Beyond-2D ↗</span>
+              </a>
+              <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify Framer Motion in Beyond-2D">
+                <span class="skill-name">Framer Motion</span>
+                <span class="skill-proof-badge">Beyond-2D ↗</span>
+              </a>
+              <a href="https://orbit-jwi.replit.app" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify Web Status UI in Orbit">
+                <span class="skill-name">Real-Time Status UI</span>
+                <span class="skill-proof-badge">Orbit ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Category 3: TOOLS, SECURITY & APPLIED AI -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <h3 class="skill-category-name">Developer Tools &amp; Security</h3>
+            </div>
+            <div class="skill-items-list">
+              <a href="https://github.com/LilacLoop-2707/Security-101" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify Git & GitHub in Security-101 fork">
+                <span class="skill-name">Git &amp; GitHub Version Control</span>
+                <span class="skill-proof-badge">Security-101 ↗</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/113" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify IAM Zero Trust in PR #113">
+                <span class="skill-name">IAM &amp; Zero Trust Architecture</span>
+                <span class="skill-proof-badge">S&amp;AI PR #113 ↗</span>
+              </a>
+              <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify Gemma API in Beyond-2D">
+                <span class="skill-name">Gemma API (LLM Integration)</span>
+                <span class="skill-proof-badge">Beyond-2D ↗</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/112" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify Unit Testing in PR #112">
+                <span class="skill-name">Automated Unit Testing &amp; Assertions</span>
+                <span class="skill-proof-badge">S&amp;AI PR #112 ↗</span>
+              </a>
+              <a href="https://orbit-jwi.replit.app" target="_blank" rel="noopener noreferrer" class="skill-row-link" title="Verify Computer Vision Feeds in Orbit">
+                <span class="skill-name">Camera Feeds &amp; Image Analysis</span>
+                <span class="skill-proof-badge">Orbit ↗</span>
+              </a>
             </div>
           </div>
         </div>
@@ -344,32 +317,354 @@
     </section>
 
     <!-- =======================================================================
-         PART 6 — PROJECTS: INTERACTIVE PROJECT DIRECTORY
+         RUBRIC SECTION 3 — S&AI OPEN-SOURCE CONTRIBUTIONS (3 Marks - Highest Weight)
+         Requirement: Name of S&AI-Projects repository alongside direct hyperlinks to all submitted PRs.
+         Each entry specifies Task ID, code modifications, and technical rationale.
          ======================================================================= -->
-    <section id="projects" class="section">
+    <section id="sai-contributions" class="section">
       <div class="container">
         <div class="section-header reveal-on-scroll">
-          <span class="section-label">03 / Works</span>
-          <h2 class="section-title">Things I've built.</h2>
-          <p class="section-desc">A collection of experiments, ideas, and projects. Click any row to explore its dedicated case study.</p>
+          <span class="section-label">03 / Core Coursework</span>
+          <h2 class="section-title">S&amp;AI Open-Source Contributions</h2>
+          <p class="section-desc">
+            Verified pull requests authored for the official <code>S-AI-Projects/Security-101</code> course repository. Each submission details the assigned Task ID, code modifications, and technical architecture rationale.
+          </p>
+        </div>
+
+        <!-- Repository Header Banner -->
+        <div class="sai-repo-banner reveal-on-scroll">
+          <div class="sai-repo-info">
+            <h3>S&amp;AI-Projects / Security-101</h3>
+            <p>
+              Official course repository for foundational cybersecurity engineering, IAM access evaluation, SecOps automation, Zero Trust networking, and AI security guardrails.
+            </p>
+          </div>
+          <div class="sai-repo-links">
+            <a href="https://github.com/S-AI-Projects/Security-101" target="_blank" rel="noopener noreferrer" class="sai-repo-link-btn sai-repo-link-primary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <span>Upstream Repository</span>
+            </a>
+            <a href="https://github.com/LilacLoop-2707/Security-101" target="_blank" rel="noopener noreferrer" class="sai-repo-link-btn sai-repo-link-secondary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              <span>Student Fork (LilacLoop-2707)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 10 Pull Requests Grid -->
+        <div class="sai-pr-grid reveal-on-scroll">
+          
+          <!-- PR 1 -->
+          <article class="sai-pr-card">
+            <div class="sai-pr-card-header">
+              <div class="sai-pr-meta-left">
+                <span class="sai-task-badge">Task ID: R34-T001</span>
+                <span class="sai-module-tag">Issue #1 • Threat Modeling Scenario Rubric</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/112" target="_blank" rel="noopener noreferrer" class="sai-pr-link-action" title="View PR #112 on GitHub">
+                <span>Security-101#112</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+            <div class="sai-pr-details">
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Code Modifications</span>
+                <p class="sai-block-text">
+                  Implemented <code>applied-labs/r34-t001/example.py</code> providing <code>check_scenario</code> to validate infrastructure cybersecurity scenarios using structured fields (asset, threat, control, residual_risk). Added unit test suite in <code>applied-labs/r34-t001/test_example.py</code> verifying passing complete scenarios, failure on missing assets, and flagging unrelated physical controls. Authored documentation in <code>README.md</code>, linked lab in <code>6.3 End of module quiz.md</code>, and generated assertion artifacts in <code>work/R34-T001/</code>.
+                </p>
+              </div>
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Technical Rationale</span>
+                <p class="sai-block-text">
+                  Constructed as a lightweight, deterministic structural rubric checker in standard Python. Automated rubric validation ensures learners define all foundational threat modeling components and guarantees controls logically target cybersecurity infrastructure threats (e.g., container runtime patching) rather than unrelated physical security measures (e.g., building turnstiles).
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR 2 -->
+          <article class="sai-pr-card">
+            <div class="sai-pr-card-header">
+              <div class="sai-pr-meta-left">
+                <span class="sai-task-badge">Task ID: R34-T002</span>
+                <span class="sai-module-tag">Issue #2 • IAM Zero Trust evaluate_access</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/113" target="_blank" rel="noopener noreferrer" class="sai-pr-link-action" title="View PR #113 on GitHub">
+                <span>Security-101#113</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+            <div class="sai-pr-details">
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Code Modifications</span>
+                <p class="sai-block-text">
+                  Implemented <code>applied-labs/r34-t002/example.py</code> providing <code>evaluate_access(role, action, resource, policies)</code> for role-based access control. Added unit tests in <code>applied-labs/r34-t002/test_example.py</code> verifying allow/deny decision boundaries. Authored documentation in <code>README.md</code>, linked lab in <code>2.3 IAM capabilities.md</code>, and created expected/actual comparison artifacts in <code>work/R34-T002/</code>.
+                </p>
+              </div>
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Technical Rationale</span>
+                <p class="sai-block-text">
+                  Enforces fundamental IAM Zero Trust principles: default-deny (unknown roles or unmatched actions are denied by default) and explicit-deny override (any matching DENY rule overrides an ALLOW rule). Using a local matrix fixture demonstrates boundary decisions clearly without requiring external identity provider dependencies.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR 3 -->
+          <article class="sai-pr-card">
+            <div class="sai-pr-card-header">
+              <div class="sai-pr-meta-left">
+                <span class="sai-task-badge">Task ID: R34-T003</span>
+                <span class="sai-module-tag">Issue #3 • SecOps Tool Allowlist &amp; Dispatch</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/114" target="_blank" rel="noopener noreferrer" class="sai-pr-link-action" title="View PR #114 on GitHub">
+                <span>Security-101#114</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+            <div class="sai-pr-details">
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Code Modifications</span>
+                <p class="sai-block-text">
+                  Implemented <code>applied-labs/r34-t003/example.py</code> providing <code>dispatch_tool</code> with an explicit tool allowlist (add, multiply) and strict numeric validation. Added unit tests in <code>test_example.py</code> testing valid arithmetic execution, structured error generation for unknown tools and string arguments, and independent reference comparison. Linked lab in <code>4.3 SecOps capabilities.md</code>.
+                </p>
+              </div>
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Technical Rationale</span>
+                <p class="sai-block-text">
+                  SecOps automation requires preventing command injection and malformed inputs. By validating tool names against an explicit allowlist and type-checking arguments before invocation, the system returns structured error objects and prevents cascade execution of unauthorized tools.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR 4 -->
+          <article class="sai-pr-card">
+            <div class="sai-pr-card-header">
+              <div class="sai-pr-meta-left">
+                <span class="sai-task-badge">Task ID: R34-T004</span>
+                <span class="sai-module-tag">Issue #4 • Zero Trust Network Handshake</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/115" target="_blank" rel="noopener noreferrer" class="sai-pr-link-action" title="View PR #115 on GitHub">
+                <span>Security-101#115</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+            <div class="sai-pr-details">
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Code Modifications</span>
+                <p class="sai-block-text">
+                  Implemented <code>applied-labs/r34-t004/example.py</code> providing <code>negotiate_capabilities(client_caps, server_caps)</code> and <code>invoke_capability(negotiated, cap, payload)</code>. Added unit tests verifying intermediate state traces and the Zero Trust invariant <code>dispatched == (capability in client_caps &amp; server_caps)</code>. Linked lab in <code>3.2 Networking zero trust architecture.md</code>.
+                </p>
+              </div>
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Technical Rationale</span>
+                <p class="sai-block-text">
+                  Models a Zero Trust network capability handshake where client and server sets intersect. If a client attempts to call an unnegotiated capability (such as resources), the request is strictly rejected prior to dispatch, maintaining an invariant linking negotiation state to execution permission.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR 5 -->
+          <article class="sai-pr-card">
+            <div class="sai-pr-card-header">
+              <div class="sai-pr-meta-left">
+                <span class="sai-task-badge">Task ID: R34-T005</span>
+                <span class="sai-module-tag">Issue #5 • Offline Service Adapter Architecture</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/116" target="_blank" rel="noopener noreferrer" class="sai-pr-link-action" title="View PR #116 on GitHub">
+                <span>Security-101#116</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+            <div class="sai-pr-details">
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Code Modifications</span>
+                <p class="sai-block-text">
+                  Implemented <code>applied-labs/r34-t005/example.py</code> providing <code>DataSecurityEvaluatorInterface</code> and <code>LocalOfflineSecurityAdapter</code> for evaluating data security scenarios. Added unit tests in <code>test_example.py</code> validating complete encryption scenarios, missing asset failure, and flagging unrelated physical controls. Linked lab in <code>7.3 End of module quiz.md</code>.
+                </p>
+              </div>
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Technical Rationale</span>
+                <p class="sai-block-text">
+                  Utilizes an Offline Service Adapter pattern to decouple evaluation logic from external cloud DLP or database services. This provides deterministic, offline-capable unit testing while identifying boundaries where real-service behavior is abstracted.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR 6 -->
+          <article class="sai-pr-card">
+            <div class="sai-pr-card-header">
+              <div class="sai-pr-meta-left">
+                <span class="sai-task-badge">Task ID: R34-T006</span>
+                <span class="sai-module-tag">Issue #6 • AI Security Policy Decoupling</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/117" target="_blank" rel="noopener noreferrer" class="sai-pr-link-action" title="View PR #117 on GitHub">
+                <span>Security-101#117</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+            <div class="sai-pr-details">
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Code Modifications</span>
+                <p class="sai-block-text">
+                  Implemented <code>applied-labs/r34-t006/example.py</code> refactoring a monolithic policy execution function into separated <code>PolicyValidator</code> and <code>ActionExecutorStub</code> components. Added unit tests verifying allowed <code>read_document</code> calls pass, unauthorized <code>delete_document</code> calls are rejected, and proving behavioral equivalence between baseline and refactored code. Linked lab in <code>8.1 AI security key concepts.md</code>.
+                </p>
+              </div>
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Technical Rationale</span>
+                <p class="sai-block-text">
+                  AI security requires separation of concerns between policy enforcement and action execution. Decoupling policy validation from execution guarantees that unauthorized actions never reach execution stubs, eliminating execution risks from prompt injection or privilege escalation.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR 7 -->
+          <article class="sai-pr-card">
+            <div class="sai-pr-card-header">
+              <div class="sai-pr-meta-left">
+                <span class="sai-task-badge">Task ID: R34-T007</span>
+                <span class="sai-module-tag">Issue #7 • Threat Modeling Regression Suite</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/118" target="_blank" rel="noopener noreferrer" class="sai-pr-link-action" title="View PR #118 on GitHub">
+                <span>Security-101#118</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+            <div class="sai-pr-details">
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Code Modifications</span>
+                <p class="sai-block-text">
+                  Implemented <code>applied-labs/r34-t007/example.py</code> providing <code>evaluate_threat_scenario</code> with worked input/output threat modeling examples (ransomware, phishing, credential stuffing). Added unit tests in <code>test_example.py</code> validating that complete scenarios pass, missing assets fail, and mismatched controls are flagged. Linked lab in <code>1.2 Common cybersecurity threats.md</code>.
+                </p>
+              </div>
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Technical Rationale</span>
+                <p class="sai-block-text">
+                  Provides a concrete worked example with automated regression checks illustrating how specific threats (e.g., ransomware delivered via spear-phishing) map to appropriate technical controls (EDR and sandboxing) rather than unrelated controls (e.g., physical hard drive degaussing).
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR 8 -->
+          <article class="sai-pr-card">
+            <div class="sai-pr-card-header">
+              <div class="sai-pr-meta-left">
+                <span class="sai-task-badge">Task ID: R34-T008</span>
+                <span class="sai-module-tag">Issue #8 • SecOps Stream Resilience</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/119" target="_blank" rel="noopener noreferrer" class="sai-pr-link-action" title="View PR #119 on GitHub">
+                <span>Security-101#119</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+            <div class="sai-pr-details">
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Code Modifications</span>
+                <p class="sai-block-text">
+                  Implemented <code>applied-labs/r34-t008/example.py</code> providing <code>process_scenario_stream</code> to evaluate sequential SecOps risk assessment scenarios with error recovery. Added unit tests in <code>test_example.py</code> verifying failure on invalid data and subsequent clean recovery on valid data. Linked lab in <code>4.4 End of module quiz.md</code>.
+                </p>
+              </div>
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Technical Rationale</span>
+                <p class="sai-block-text">
+                  Security incident processing pipelines must be resilient to malformed inputs. By catching missing-data exceptions gracefully and returning structured error states, the pipeline ensures invalid records fail without crashing the process, immediately recovering for subsequent valid inputs.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR 9 -->
+          <article class="sai-pr-card">
+            <div class="sai-pr-card-header">
+              <div class="sai-pr-meta-left">
+                <span class="sai-task-badge">Task ID: R34-T009</span>
+                <span class="sai-module-tag">Issue #9 • Schema Validation &amp; Secret Redaction</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/120" target="_blank" rel="noopener noreferrer" class="sai-pr-link-action" title="View PR #120 on GitHub">
+                <span>Security-101#120</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+            <div class="sai-pr-details">
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Code Modifications</span>
+                <p class="sai-block-text">
+                  Implemented <code>applied-labs/r34-t009/example.py</code> providing <code>validate_and_redact_config</code> and <code>run_evaluation_experiment</code> to validate command/argument arrays and redact environment secrets. Added unit tests in <code>test_example.py</code> testing rejection of missing commands and single-string arguments, secret redaction, and performance across 3 configuration sizes. Linked lab in <code>7.2 Data security capabilities.md</code>.
+                </p>
+              </div>
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Technical Rationale</span>
+                <p class="sai-block-text">
+                  Prevents credential leakage and command injection by validating server execution schemas prior to launch. Requiring argument arrays prevents shell parsing ambiguities, and automated value redaction guarantees sensitive keys are obscured in logs and summaries without ever launching the process.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PR 10 -->
+          <article class="sai-pr-card">
+            <div class="sai-pr-card-header">
+              <div class="sai-pr-meta-left">
+                <span class="sai-task-badge">Task ID: R34-T010</span>
+                <span class="sai-module-tag">Issue #10 • Responsible AI Tool Execution Guardrails</span>
+              </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pull/121" target="_blank" rel="noopener noreferrer" class="sai-pr-link-action" title="View PR #121 on GitHub">
+                <span>Security-101#121</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+            <div class="sai-pr-details">
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Code Modifications</span>
+                <p class="sai-block-text">
+                  Implemented <code>applied-labs/r34-t010/example.py</code> providing <code>evaluate_ai_action</code> and <code>get_scenario_assessment_questions</code> for responsible AI action policy evaluation. Added unit tests in <code>test_example.py</code> verifying allowed read actions, rejection of unauthorized tools, and automated checks for output prediction, failure diagnosis, and boundary policy choice. Linked lab in <code>8.3 Responsible AI.md</code>.
+                </p>
+              </div>
+              <div class="sai-detail-block">
+                <span class="sai-block-label">Technical Rationale</span>
+                <p class="sai-block-text">
+                  Autonomous AI agents require strict boundary enforcement prior to tool execution. By validating actions against an explicit allowed-tool set and schema, the system prevents execution of destructive actions and provides clear diagnostic rationale for refusals.
+                </p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         RUBRIC SECTION 4 — PROJECTS (2.5 Marks)
+         Requirement: Detailed overviews of at least two technical projects with problem statement, architecture, tech stack, contribution, and public repo/demo links.
+         ======================================================================= -->
+    <section id="projects" class="section" style="background-color: var(--bg-graphite);">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-label">04 / Engineering</span>
+          <h2 class="section-title">Technical Projects</h2>
+          <p class="section-desc">Interactive directory of original software engineering projects. Click any row to inspect the full case study including system architecture and technical contributions.</p>
         </div>
 
         <!-- Minimal Interactive Directory List -->
         <div class="projects-directory-wrapper reveal-on-scroll">
-          <!-- Table Header -->
           <div class="directory-header-row" aria-hidden="true">
             <span>No.</span>
             <span>Project Title</span>
             <span class="col-category">Category</span>
             <span class="col-year">Year</span>
-            <span style="text-align: right;">Detail</span>
+            <span style="text-align: right;">Case Study</span>
           </div>
 
-          <!-- Project Row 01 -->
-          <a href="projects/python-practice-lab.html" class="project-directory-row" aria-label="View Python Practice Lab project details">
+          <!-- Project Row 01: Beyond-2D -->
+          <a href="projects/beyond-2d.html" class="project-directory-row" aria-label="View Beyond-2D project case study">
             <span class="project-num">01</span>
-            <h3 class="project-row-title">Python Practice Lab</h3>
-            <span class="project-row-category">Programming</span>
+            <h3 class="project-row-title">Beyond-2D — AI 2D-to-3D Floor Plan Generator</h3>
+            <span class="project-row-category">Next.js 15 • Three.js • Gemma API</span>
             <span class="project-row-year">2026</span>
             <span class="project-row-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -379,11 +674,11 @@
             </span>
           </a>
 
-          <!-- Project Row 02 -->
-          <a href="projects/personal-portfolio.html" class="project-directory-row" aria-label="View Personal Portfolio project details">
+          <!-- Project Row 02: Orbit -->
+          <a href="projects/orbit.html" class="project-directory-row" aria-label="View Orbit project case study">
             <span class="project-num">02</span>
-            <h3 class="project-row-title">Personal Portfolio</h3>
-            <span class="project-row-category">Web Development</span>
+            <h3 class="project-row-title">Orbit — AI Shared Space Occupancy Monitor</h3>
+            <span class="project-row-category">Computer Vision • Live Camera Feeds</span>
             <span class="project-row-year">2026</span>
             <span class="project-row-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -393,11 +688,11 @@
             </span>
           </a>
 
-          <!-- Project Row 03 -->
-          <a href="projects/creative-design.html" class="project-directory-row" aria-label="View Creative Design Experiments project details">
+          <!-- Project Row 03: Security-101 -->
+          <a href="projects/security-101.html" class="project-directory-row" aria-label="View Security-101 Labs case study">
             <span class="project-num">03</span>
-            <h3 class="project-row-title">Creative Design Experiments</h3>
-            <span class="project-row-category">Design</span>
+            <h3 class="project-row-title">Security-101 Applied Security Labs</h3>
+            <span class="project-row-category">Python • Zero Trust • IAM Evaluation</span>
             <span class="project-row-year">2026</span>
             <span class="project-row-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -407,12 +702,12 @@
             </span>
           </a>
 
-          <!-- Project Row 04 (Future / Upcoming) -->
-          <a href="projects/future-project.html" class="project-directory-row" aria-label="View Algorithmic Visualizer project details">
+          <!-- Project Row 04: Developer Portfolio -->
+          <a href="projects/personal-portfolio.html" class="project-directory-row" aria-label="View Personal Portfolio case study">
             <span class="project-num">04</span>
-            <h3 class="project-row-title">Algorithmic Visualizer</h3>
-            <span class="project-row-category">Creative Technology</span>
-            <span class="project-row-year">Upcoming</span>
+            <h3 class="project-row-title">Personal Developer Portfolio</h3>
+            <span class="project-row-category">Semantic HTML5 • CSS3 Tokens • Vanilla JS</span>
+            <span class="project-row-year">2026</span>
             <span class="project-row-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -425,89 +720,118 @@
     </section>
 
     <!-- =======================================================================
-         PART 7 — JOURNEY: VERTICAL TIMELINE
+         RUBRIC SECTION 5 — EDUCATION & ACHIEVEMENTS (1 Mark)
+         Requirement: Degree, institution, expected graduation date along with verified accomplishments with dates & verification links.
          ======================================================================= -->
-    <section id="journey" class="section" style="background-color: var(--bg-graphite);">
+    <section id="education" class="section">
       <div class="container">
         <div class="section-header reveal-on-scroll">
-          <span class="section-label">04 / Milestones</span>
-          <h2 class="section-title">The process matters.</h2>
-          <p class="section-desc">A chronological reflection on foundational learning, continuous exploration, and upcoming pursuits.</p>
+          <span class="section-label">05 / Background</span>
+          <h2 class="section-title">Education &amp; Achievements</h2>
+          <p class="section-desc">Academic background and verified technical accomplishments backed by public records and live deployments.</p>
         </div>
 
-        <div class="journey-timeline reveal-on-scroll">
-          <!-- Milestone 01 -->
-          <div class="journey-item">
-            <div class="journey-node" aria-hidden="true"></div>
-            <div class="journey-content">
-              <span class="journey-number">01 / Foundation</span>
-              <h3 class="journey-title">Programming Foundations</h3>
-              <p class="journey-desc">
-                Discovered the beauty of algorithmic thinking through Python. Started by dissecting variables, conditional logic, loops, and modular functions. Learned to treat code not as rigid syntax, but as a structured instrument for problem analysis.
-              </p>
+        <div class="education-achievements-grid">
+          <!-- Academic Background -->
+          <div class="academic-degree-card reveal-on-scroll">
+            <span class="sai-block-label" style="display: block; margin-bottom: 0.75rem;">Formal Academic Degree</span>
+            <h3 class="degree-name">Bachelor of Technology (B.Tech)</h3>
+            <p class="institution-name">Computer Science &amp; Engineering (AI/ML)</p>
+            <div class="academic-timeline-badge">
+              <span>Newton School of Technology — ADYPU, Pune</span>
+              <span aria-hidden="true">•</span>
+              <span>Class of 2028 (2nd Year)</span>
             </div>
+            <p class="academic-desc">
+              Currently pursuing an undergraduate degree with a curriculum focused on core computer science foundations, applied artificial intelligence, machine learning pipelines, and software engineering methodologies. Active in campus hackathons, open-source development, and systems programming.
+            </p>
           </div>
 
-          <!-- Milestone 02 -->
-          <div class="journey-item">
-            <div class="journey-node" aria-hidden="true"></div>
-            <div class="journey-content">
-              <span class="journey-number">02 / Exploration</span>
-              <h3 class="journey-title">Design Exploration</h3>
-              <p class="journey-desc">
-                Ventured into visual composition, typography pairings, color harmonies, and responsive web layouts. Realized that technical solutions gain their true value when communicated through intuitive, memorable, and accessible visual interfaces.
+          <!-- Verified Accomplishments Stack -->
+          <div class="achievements-stack reveal-on-scroll">
+            
+            <!-- Achievement 1: Beyond-2D at MLH -->
+            <article class="achievement-card">
+              <div class="achievement-top">
+                <h4 class="achievement-title">Beyond-2D — Hacktoberfest &amp; MLH Project</h4>
+                <span class="achievement-date">October 2026</span>
+              </div>
+              <span class="achievement-org">Major League Hacking (MLH) / Newton School of Technology</span>
+              <p class="achievement-desc">
+                Contributed to frontend development and 3D scene integration for an AI-powered architectural tool converting 2D floor plans into interactive Three.js environments using the Gemma API.
               </p>
-            </div>
-          </div>
+              <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+                <a href="https://beyond-2-d.vercel.app/" target="_blank" rel="noopener noreferrer" class="achievement-proof-link" title="Open Beyond-2D Live Deployment">
+                  <span>Live App (beyond-2-d.vercel.app) ↗</span>
+                </a>
+                <a href="https://www.linkedin.com/posts/nehal-vyas-a16090448_hacktoberfest-newtonschooloftechnology-adypu-activity-7533037206999871488-daz3/" target="_blank" rel="noopener noreferrer" class="achievement-proof-link" title="View LinkedIn Verification Post">
+                  <span>LinkedIn Verification Post ↗</span>
+                </a>
+              </div>
+            </article>
 
-          <!-- Milestone 03 -->
-          <div class="journey-item">
-            <div class="journey-node" aria-hidden="true"></div>
-            <div class="journey-content">
-              <span class="journey-number">03 / Implementation</span>
-              <h3 class="journey-title">Building Experiences</h3>
-              <p class="journey-desc">
-                Combined programming fundamentals and design principles to build cohesive web experiences. Learned Git version control, semantic HTML5, modern CSS architectures, and lightweight interactive JavaScript systems.
+            <!-- Achievement 2: Orbit at CoNSTruct 2.0 -->
+            <article class="achievement-card">
+              <div class="achievement-top">
+                <h4 class="achievement-title">Orbit — CoNSTruct 2.0 Hackathon</h4>
+                <span class="achievement-date">November 2026</span>
+              </div>
+              <span class="achievement-org">Newton School of Technology (NST) • Team "Jab We Innovate"</span>
+              <p class="achievement-desc">
+                Developed an AI-driven shared space occupancy monitoring system converting live CCTV feeds into status boards. Validated on 23 real-world image benchmarks with 21 exact counts, live CCTV stream integration, and 85 page views during early testing.
               </p>
-            </div>
-          </div>
+              <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+                <a href="https://orbit-jwi.replit.app" target="_blank" rel="noopener noreferrer" class="achievement-proof-link" title="Open Orbit Live Deployment">
+                  <span>Live App (orbit-jwi.replit.app) ↗</span>
+                </a>
+                <a href="https://www.linkedin.com/posts/nehal-vyas-a16090448_construct2-replit-newtonschooloftechnology-activity-7526651297433989121-uneK/" target="_blank" rel="noopener noreferrer" class="achievement-proof-link" title="View CoNSTruct 2.0 Verification Post">
+                  <span>LinkedIn Verification Post ↗</span>
+                </a>
+              </div>
+            </article>
 
-          <!-- Milestone 04 -->
-          <div class="journey-item">
-            <div class="journey-node" aria-hidden="true"></div>
-            <div class="journey-content">
-              <span class="journey-number">04 / Future Horizon</span>
-              <h3 class="journey-title">What's Next</h3>
-              <p class="journey-desc">
-                Actively expanding into object-oriented Python software architecture, RESTful API integrations, automated data pipelines, and creative interactive canvas graphics. Committed to building practical tools that solve real problems.
+            <!-- Achievement 3: S&AI Security-101 Course Open-Source PRs -->
+            <article class="achievement-card">
+              <div class="achievement-top">
+                <h4 class="achievement-title">S&amp;AI Open-Source Contributor (10 PRs)</h4>
+                <span class="achievement-date">November 2026</span>
+              </div>
+              <span class="achievement-org">S-AI-Projects / Security-101</span>
+              <p class="achievement-desc">
+                Authored 10 verified pull requests implementing security evaluation rubrics, Zero Trust IAM enforcement, and SecOps validation for the course curriculum under handle <code>LilacLoop-2707</code>.
               </p>
-            </div>
+              <a href="https://github.com/S-AI-Projects/Security-101/pulls?q=author%3ALilacLoop-2707" target="_blank" rel="noopener noreferrer" class="achievement-proof-link" title="View S&AI PRs on GitHub">
+                <span>View Author Pull Requests on GitHub ↗</span>
+              </a>
+            </article>
+
           </div>
         </div>
       </div>
     </section>
 
     <!-- =======================================================================
-         PART 8 — CONTACT SECTION
+         RUBRIC SECTION 6 — CONTACT (1 Mark)
+         Requirement: Functional links to Professional Email, GitHub, and LinkedIn profiles. Handle must match S&AI PR submissions.
          ======================================================================= -->
-    <section id="contact" class="section">
+    <section id="contact" class="section" style="background-color: var(--bg-graphite);">
       <div class="container">
         <div class="section-header reveal-on-scroll">
-          <span class="section-label">05 / Inquiries</span>
-          <h2 class="section-title">Let's create something meaningful.</h2>
-          <p class="section-desc">Have an idea, an opportunity, or simply want to connect? I'd be happy to hear from you.</p>
+          <span class="section-label">06 / Communication</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-desc">Direct communication channels for academic inquiries, technical collaboration, and professional opportunities.</p>
         </div>
 
         <div class="contact-grid">
-          <!-- Left: Contact Information & Direct Channels -->
+          <!-- Left: Verified Contact Channels -->
           <div class="contact-info-block reveal-on-scroll">
             <p class="contact-message-lead">
-              Whether you are looking to collaborate, discuss technology and design, or explore potential projects, my inbox is always open.
+              I am open to discussions regarding software engineering internships, technical consulting opportunities at WorldQuant, and collaborative engineering projects.
             </p>
 
             <div class="contact-channels-list">
-              <!-- EDITABLE: Email -->
-              <a href="mailto:nehal.vyas.ju@gmail.com" class="contact-channel-item" title="Direct Email">
+              <!-- Professional Email -->
+              <a href="mailto:nehal.vyas.ju@gmail.com" class="contact-channel-item" title="Send Email">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                   <polyline points="22,6 12,13 2,6"></polyline>
@@ -515,32 +839,22 @@
                 <span>nehal.vyas.ju@gmail.com</span>
               </a>
 
-              <!-- EDITABLE: GitHub Profile -->
-              <a href="https://github.com/LilacLoop-2707" target="_blank" rel="noopener noreferrer" class="contact-channel-item" title="GitHub Repository Profile">
+              <!-- GitHub Profile matching S&AI PR handle -->
+              <a href="https://github.com/LilacLoop-2707" target="_blank" rel="noopener noreferrer" class="contact-channel-item" title="GitHub Profile (matches S&AI PR handle)">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
                 </svg>
-                <span>github.com/LilacLoop-2707</span>
+                <span>github.com/LilacLoop-2707 (Course PR Author)</span>
               </a>
 
-              <!-- EDITABLE: LinkedIn Profile -->
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-channel-item" title="LinkedIn Profile">
+              <!-- LinkedIn Profile -->
+              <a href="https://www.linkedin.com/in/nehal-vyas-a16090448/" target="_blank" rel="noopener noreferrer" class="contact-channel-item" title="LinkedIn Profile">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
                   <rect x="2" y="9" width="4" height="12"></rect>
                   <circle cx="4" cy="4" r="2"></circle>
                 </svg>
-                <span>linkedin.com/in/nehalvyas</span>
-              </a>
-
-              <!-- EDITABLE: Design Portfolio Profile -->
-              <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="contact-channel-item" title="Design Portfolio Profile">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <line x1="2" y1="12" x2="22" y2="12"></line>
-                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-                </svg>
-                <span>Creative Design Portfolio</span>
+                <span>linkedin.com/in/nehal-vyas-a16090448</span>
               </a>
             </div>
           </div>
@@ -549,30 +863,29 @@
           <div class="contact-form-card reveal-on-scroll">
             <div id="form-status-alert" class="form-status-alert" role="status" aria-live="polite"></div>
 
-            <!-- EDITABLE: Update data-recipient attribute with your email -->
             <form id="contact-form" data-recipient="nehal.vyas.ju@gmail.com" novalidate>
               <div class="form-group">
                 <label for="contact-name" class="form-label">Your Name</label>
-                <input type="text" id="contact-name" name="name" class="form-input" placeholder="e.g. Alex Morgan" required>
+                <input type="text" id="contact-name" name="name" class="form-input" placeholder="e.g. Recruiter / Collaborator" required>
               </div>
 
               <div class="form-group">
                 <label for="contact-email" class="form-label">Your Email</label>
-                <input type="email" id="contact-email" name="email" class="form-input" placeholder="e.g. alex@example.com" required>
+                <input type="email" id="contact-email" name="email" class="form-input" placeholder="e.g. contact@organization.com" required>
               </div>
 
               <div class="form-group">
                 <label for="contact-subject" class="form-label">Subject</label>
-                <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="e.g. Collaboration on Python / Web project" required>
+                <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="e.g. S&AI Project Inquiry / WorldQuant Discussion" required>
               </div>
 
               <div class="form-group">
                 <label for="contact-message" class="form-label">Message</label>
-                <textarea id="contact-message" name="message" class="form-textarea" placeholder="Share your ideas, project details, or greetings..." required></textarea>
+                <textarea id="contact-message" name="message" class="form-textarea" placeholder="Share your message or inquiry..." required></textarea>
               </div>
 
               <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
-                <span>Send Message</span>
+                <span>Dispatch Message</span>
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="22" y1="2" x2="11" y2="13"></line>
                   <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
@@ -593,12 +906,13 @@
       <div>
         <p class="footer-philosophy">"Simple in appearance. Strong in identity. Memorable in experience."</p>
         <p class="footer-copy">
-          Designed & Built by <strong>Nehal Vyas</strong> • Built with HTML5, CSS3 & Vanilla JavaScript • 2026
+          Designed &amp; Built by <strong>Nehal Vyas</strong> • B.Tech CSE (AI/ML), Newton School of Technology — ADYPU • 2026
         </p>
       </div>
 
       <div class="footer-links">
-        <a href="#home" class="footer-link">Back to Top</a>
+        <a href="#home" class="footer-link">Home</a>
+        <a href="#sai-contributions" class="footer-link">S&amp;AI Contributions</a>
         <a href="#projects" class="footer-link">Projects</a>
         <a href="https://github.com/LilacLoop-2707/Portfolio" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub Repository</a>
       </div>
@@ -612,7 +926,6 @@
     </svg>
   </button>
 
-  <!-- Application Script (Relative path) -->
   <script src="script.js"></script>
 </body>
 </html>

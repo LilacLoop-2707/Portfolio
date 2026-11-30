@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orbit — AI Shared Space Occupancy Monitor | Nehal Vyas Portfolio</title>
+  <meta name="description" content="Technical case study of Orbit: An AI-powered occupancy detection and facility monitoring system built during CoNSTruct 2.0 by Team Jab We Innovate.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <div id="cursor-spotlight" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" role="banner">
+    <div class="container nav-container">
+      <a href="../index.html#home" class="nav-brand" aria-label="Home">
+        <span class="brand-dot"></span>
+        <span>Nehal Vyas</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+          <li><a href="../index.html#sai-contributions" class="nav-link">S&amp;AI Contributions</a></li>
+          <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+          <li><a href="../index.html#education" class="nav-link">Education &amp; Achievements</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle light or dark theme" title="Toggle Theme"></button>
+        <button class="mobile-nav-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <a href="../index.html#about" class="nav-link">About</a>
+    <a href="../index.html#skills" class="nav-link">Skills</a>
+    <a href="../index.html#sai-contributions" class="nav-link">S&amp;AI Contributions</a>
+    <a href="../index.html#projects" class="nav-link">Projects</a>
+    <a href="../index.html#education" class="nav-link">Education &amp; Achievements</a>
+    <a href="../index.html#contact" class="nav-link">Contact</a>
+  </div>
+
+  <main id="main-content">
+    <header class="project-detail-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="project-nav-back">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back to All Projects</span>
+        </a>
+
+        <div class="project-detail-meta">
+          <span class="project-detail-category">Computer Vision • Live Camera Feeds</span>
+          <span aria-hidden="true">•</span>
+          <span>Year: 2026</span>
+          <span aria-hidden="true">•</span>
+          <span>CoNSTruct 2.0 Hackathon</span>
+        </div>
+
+        <h1 class="project-detail-title">Orbit — Shared Space Monitoring System</h1>
+
+        <p class="project-detail-lead">
+          An AI-powered occupancy monitoring system that converts ordinary cameras and existing CCTV feeds into real-time availability status boards with strict privacy preservation.
+        </p>
+      </div>
+    </header>
+
+    <div class="project-detail-body">
+      <div class="container detail-layout-grid">
+        <article class="detail-content-column">
+          <!-- Problem Statement -->
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Problem Statement</h2>
+            <p class="detail-paragraph">
+              In university campuses, hostels, and shared communal spaces, facilities such as laundry rooms, gyms, libraries, and dining halls experience volatile surges in utilization. Students waste substantial time walking to distant facilities only to find all washing machines, treadmills, or study desks occupied.
+            </p>
+            <p class="detail-paragraph">
+              Traditional IoT hardware solutions require installing expensive, proprietary smart sensors on every single appliance or desk. Conversely, streaming raw security video to residents violates personal privacy. Orbit was created to solve this dilemma: leveraging existing CCTV infrastructure to provide accurate occupancy telemetry without storing video or compromising individual privacy.
+            </p>
+          </section>
+
+          <!-- Solution Architecture -->
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Solution Architecture</h2>
+            <p class="detail-paragraph">
+              Orbit implements a decoupled, edge-compatible analysis pipeline:
+            </p>
+            <p class="detail-paragraph">
+              <strong>1. Feed Ingestion:</strong> Connects to Wi-Fi camera streams from standard smartphone lenses or RTSP feeds from existing CCTV cameras.<br>
+              <strong>2. Computer Vision Analysis:</strong> Lightweight image processing frames evaluate bounding zones for human presence and appliance status (e.g., active laundry machines versus available units).<br>
+              <strong>3. Privacy-Conscious Transformation:</strong> Critical Zero Trust privacy invariant: raw image frames are processed ephemerally in memory and discarded. No facial recognition or biometric profiles are ever generated. Users view only aggregated status labels.<br>
+              <strong>4. Real-Time Status Board:</strong> Broadcasts clear operational status states—such as <em>Quiet</em>, <em>Moderate</em>, or <em>Busy</em>—and the precise count of vacant machines.
+            </p>
+          </section>
+
+          <!-- Architecture Visual Diagram -->
+          <div class="detail-visual-showcase" aria-label="Orbit Architecture Workflow">
+            <svg viewBox="0 0 680 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="20" y="20" width="640" height="190" rx="8" fill="#151518" stroke="#D6BD91" stroke-width="1" stroke-opacity="0.3"/>
+              
+              <!-- Pipeline Boxes -->
+              <rect x="45" y="60" width="130" height="75" rx="4" fill="#1C1B20" stroke="#D6BD91" stroke-width="1.2"/>
+              <text x="110" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">1. Camera / CCTV</text>
+              <text x="110" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">RTSP / Phone Feed</text>
+
+              <rect x="210" y="60" width="135" height="75" rx="4" fill="#481B2A" stroke="#D6BD91" stroke-width="1.2"/>
+              <text x="277" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">2. AI Vision Logic</text>
+              <text x="277" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">Occupancy Detection</text>
+
+              <rect x="380" y="60" width="130" height="75" rx="4" fill="#1C1B20" stroke="#682C40" stroke-width="1.2"/>
+              <text x="445" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">3. Privacy Barrier</text>
+              <text x="445" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">No Storage / Anonymized</text>
+
+              <rect x="545" y="60" width="105" height="75" rx="4" fill="#1C1B20" stroke="#D6BD91" stroke-width="1.2"/>
+              <text x="597" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">4. Status UI</text>
+              <text x="597" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">Quiet / Busy Board</text>
+
+              <!-- Flow arrows -->
+              <line x1="175" y1="97" x2="210" y2="97" stroke="#D6BD91" stroke-width="1.5"/>
+              <line x1="345" y1="97" x2="380" y2="97" stroke="#D6BD91" stroke-width="1.5"/>
+              <line x1="510" y1="97" x2="545" y2="97" stroke="#D6BD91" stroke-width="1.5"/>
+
+              <text x="340" y="175" fill="#D6BD91" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">ORBIT REAL-TIME OCCUPANCY TELEMETRY &amp; PRIVACY PRESERVATION</text>
+            </svg>
+            <span class="visual-caption">Architectural pipeline: Camera frame processing without persistence through to live status publishing.</span>
+          </div>
+
+          <!-- Empirical Testing & Benchmarks -->
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Empirical Testing &amp; Verification</h2>
+            <p class="detail-paragraph">
+              During the CoNSTruct 2.0 hackathon, Orbit was rigorously evaluated across real campus environments:
+            </p>
+            <p class="detail-paragraph">
+              • <strong>Benchmark Test Suite:</strong> Tested against 23 real-world photographs representing diverse lighting and crowding conditions, yielding <strong>21 exact count predictions</strong>.<br>
+              • <strong>Live CCTV Connectivity:</strong> Successfully connected to an active CCTV-style stream to verify continuous frame capture.<br>
+              • <strong>User Adoption Trial:</strong> Recorded <strong>85 page views across 7+ distinct mobile devices</strong> during live testing by residents.
+            </p>
+          </section>
+
+          <!-- Individual Contribution -->
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Individual Contribution</h2>
+            <p class="detail-paragraph">
+              Developed within Team <em>"Jab We Innovate"</em> over a one-week sprint at Newton School of Technology:
+            </p>
+            <p class="detail-paragraph">
+              • Implemented the live status display board interface showing occupancy metrics and availability badges.<br>
+              • Assisted in conducting empirical benchmark tests across the 23 photograph test fixtures.<br>
+              • Coordinated live presentation demonstrations and device testing during the CoNSTruct 2.0 evaluation.
+            </p>
+          </section>
+        </article>
+
+        <!-- Sidebar -->
+        <aside class="detail-sidebar">
+          <div class="sidebar-panel">
+            <h3 class="sidebar-panel-title">Technologies Used</h3>
+            <div class="tech-tags-flex">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Computer Vision</span>
+              <span class="tech-tag">Image Analysis</span>
+              <span class="tech-tag">Replit</span>
+              <span class="tech-tag">Camera Streams</span>
+              <span class="tech-tag">Wi-Fi Telemetry</span>
+              <span class="tech-tag">Status UI</span>
+            </div>
+          </div>
+
+          <div class="sidebar-panel">
+            <h3 class="sidebar-panel-title">Verification &amp; Deployment Links</h3>
+            <div class="project-links-stack">
+              <a href="https://orbit-jwi.replit.app" target="_blank" rel="noopener noreferrer" class="project-action-link project-action-primary">
+                <span>Open Live Deployment</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+
+              <a href="https://www.linkedin.com/posts/nehal-vyas-a16090448_construct2-replit-newtonschooloftechnology-activity-7526651297433989121-uneK/" target="_blank" rel="noopener noreferrer" class="project-action-link project-action-secondary">
+                <span>LinkedIn Verification Post</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+
+              <a href="https://github.com/LilacLoop-2707" target="_blank" rel="noopener noreferrer" class="project-action-link project-action-secondary">
+                <span>Author GitHub Profile</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Pagination -->
+      <div class="container">
+        <nav class="project-pagination-bar" aria-label="Project Navigation">
+          <a href="beyond-2d.html" class="pagination-item prev">
+            <span class="pagination-label">← Previous Project</span>
+            <span class="pagination-title">Beyond-2D</span>
+          </a>
+
+          <a href="security-101.html" class="pagination-item next">
+            <span class="pagination-label">Next Project →</span>
+            <span class="pagination-title">Security-101 Applied Labs</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-philosophy">"Simple in appearance. Strong in identity. Memorable in experience."</p>
+        <p class="footer-copy">Designed &amp; Built by <strong>Nehal Vyas</strong> • B.Tech CSE (AI/ML) • 2026</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html#home" class="footer-link">Home</a>
+        <a href="../index.html#projects" class="footer-link">Projects</a>
+        <a href="../index.html#contact" class="footer-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Scroll back to top of page" title="Back to Top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security-101 Applied Labs — Case Study | Nehal Vyas Portfolio</title>
+  <meta name="description" content="Technical case study of Security-101: 10 open-source applied security labs implementing threat modeling rubrics, Zero Trust IAM evaluation, and AI guardrails in Python.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <div id="cursor-spotlight" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" role="banner">
+    <div class="container nav-container">
+      <a href="../index.html#home" class="nav-brand" aria-label="Home">
+        <span class="brand-dot"></span>
+        <span>Nehal Vyas</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+          <li><a href="../index.html#sai-contributions" class="nav-link">S&amp;AI Contributions</a></li>
+          <li><a href="../index.html#projects" class="nav-link active">Projects</a></li>
+          <li><a href="../index.html#education" class="nav-link">Education &amp; Achievements</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle light or dark theme" title="Toggle Theme"></button>
+        <button class="mobile-nav-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <a href="../index.html#about" class="nav-link">About</a>
+    <a href="../index.html#skills" class="nav-link">Skills</a>
+    <a href="../index.html#sai-contributions" class="nav-link">S&amp;AI Contributions</a>
+    <a href="../index.html#projects" class="nav-link">Projects</a>
+    <a href="../index.html#education" class="nav-link">Education &amp; Achievements</a>
+    <a href="../index.html#contact" class="nav-link">Contact</a>
+  </div>
+
+  <main id="main-content">
+    <header class="project-detail-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="project-nav-back">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back to All Projects</span>
+        </a>
+
+        <div class="project-detail-meta">
+          <span class="project-detail-category">Python • Zero Trust • IAM Evaluation</span>
+          <span aria-hidden="true">•</span>
+          <span>Year: 2026</span>
+          <span aria-hidden="true">•</span>
+          <span>10 Pull Requests Merged / Submitted</span>
+        </div>
+
+        <h1 class="project-detail-title">Security-101 Applied Security Labs</h1>
+
+        <p class="project-detail-lead">
+          A comprehensive suite of 10 applied cybersecurity scenario validators, Zero Trust identity evaluation engines, and AI execution guardrails contributed to the official S&amp;AI curriculum.
+        </p>
+      </div>
+    </header>
+
+    <div class="project-detail-body">
+      <div class="container detail-layout-grid">
+        <article class="detail-content-column">
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Problem Statement</h2>
+            <p class="detail-paragraph">
+              Educational cybersecurity frameworks often suffer from either superficial multiple-choice assessments or brittle cloud lab environments that fail due to external API timeouts, credential expirations, and cloud billing constraints.
+            </p>
+            <p class="detail-paragraph">
+              The Security-101 curriculum required lightweight, deterministic, and offline-capable Python verification engines. These labs needed to teach learners foundational threat modeling, role-based access control, SecOps tool dispatching, Zero Trust networking handshakes, and AI prompt-injection defense through verifiable code execution and regression unit tests.
+            </p>
+          </section>
+
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Solution Architecture</h2>
+            <p class="detail-paragraph">
+              Across 10 distinct applied tasks, I designed and implemented modular Python components adhering to strict security invariants:
+            </p>
+            <p class="detail-paragraph">
+              <strong>1. Threat Modeling Rubrics (R34-T001, R34-T007):</strong> Built <code>check_scenario</code> and <code>evaluate_threat_scenario</code> to validate structured fields (asset, threat, control, residual_risk), ensuring automated rejection when physical security controls (e.g., turnstiles) are incorrectly applied to digital infrastructure threats.<br>
+              <strong>2. Zero Trust IAM Engines (R34-T002, R34-T004):</strong> Implemented <code>evaluate_access</code> enforcing strict default-deny policies and explicit-deny overrides. Engineered <code>negotiate_capabilities</code> to guarantee that only mutually negotiated client-server capabilities execute.<br>
+              <strong>3. SecOps Input Hardening (R34-T003, R34-T008, R34-T009):</strong> Validated tool allowlists, implemented stream resilience for pipeline error recovery, and enforced schema validation with automated secret key redaction.<br>
+              <strong>4. AI Security Guardrails (R34-T006, R34-T010):</strong> Decoupled policy evaluation from execution stubs, ensuring prompt-injected or unauthorized tool calls fail validation before reaching execution environments.
+            </p>
+          </section>
+
+          <div class="detail-visual-showcase" aria-label="Security-101 Architecture Overview">
+            <svg viewBox="0 0 680 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="20" y="20" width="640" height="190" rx="8" fill="#151518" stroke="#D6BD91" stroke-width="1" stroke-opacity="0.3"/>
+              
+              <!-- 4 Architecture Domains -->
+              <rect x="40" y="60" width="135" height="75" rx="4" fill="#1C1B20" stroke="#D6BD91" stroke-width="1.2"/>
+              <text x="107" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">Threat Modeling</text>
+              <text x="107" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">R34-T001 &amp; T007</text>
+
+              <rect x="195" y="60" width="135" height="75" rx="4" fill="#481B2A" stroke="#D6BD91" stroke-width="1.2"/>
+              <text x="262" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">IAM &amp; Zero Trust</text>
+              <text x="262" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">R34-T002 &amp; T004</text>
+
+              <rect x="350" y="60" width="135" height="75" rx="4" fill="#1C1B20" stroke="#682C40" stroke-width="1.2"/>
+              <text x="417" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">SecOps &amp; Redaction</text>
+              <text x="417" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">R34-T003, T008, T009</text>
+
+              <rect x="505" y="60" width="135" height="75" rx="4" fill="#1C1B20" stroke="#D6BD91" stroke-width="1.2"/>
+              <text x="572" y="90" fill="#F0E1C5" font-family="'Inter', sans-serif" font-size="11" font-weight="600" text-anchor="middle">AI Safety Guardrails</text>
+              <text x="572" y="112" fill="#AAA5A5" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="middle">R34-T006 &amp; T010</text>
+
+              <text x="340" y="175" fill="#D6BD91" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">10 PULL REQUESTS ACROSS 4 CORE SECURITY DOMAINS</text>
+            </svg>
+            <span class="visual-caption">Architectural domains implemented across 10 official S&amp;AI Pull Requests.</span>
+          </div>
+
+          <section class="detail-section-block">
+            <h2 class="detail-heading">Individual Contribution &amp; Quality Rigor</h2>
+            <p class="detail-paragraph">
+              All 10 pull requests were authored independently under GitHub handle <code>LilacLoop-2707</code>:
+            </p>
+            <p class="detail-paragraph">
+              • Implemented clean, beginner-friendly standard Python with zero heavy dependencies.<br>
+              • Created full unit test suites for each task using <code>unittest</code> fixtures, asserting both passing workflows and deliberate edge-case failures.<br>
+              • Formatted markdown lab documentation and integrated lab links directly into the respective module quiz files.<br>
+              • Generated test evidence logs, comparison reports, and assertion verifications in <code>work/R34-T00*/</code>.
+            </p>
+          </section>
+        </article>
+
+        <!-- Sidebar -->
+        <aside class="detail-sidebar">
+          <div class="sidebar-panel">
+            <h3 class="sidebar-panel-title">Technologies Used</h3>
+            <div class="tech-tags-flex">
+              <span class="tech-tag">Python 3</span>
+              <span class="tech-tag">Zero Trust</span>
+              <span class="tech-tag">IAM Policies</span>
+              <span class="tech-tag">SecOps</span>
+              <span class="tech-tag">Threat Modeling</span>
+              <span class="tech-tag">AI Guardrails</span>
+              <span class="tech-tag">Unit Testing</span>
+              <span class="tech-tag">Git Version Control</span>
+            </div>
+          </div>
+
+          <div class="sidebar-panel">
+            <h3 class="sidebar-panel-title">Repository &amp; Pull Request Links</h3>
+            <div class="project-links-stack">
+              <a href="https://github.com/S-AI-Projects/Security-101/pulls?q=author%3ALilacLoop-2707" target="_blank" rel="noopener noreferrer" class="project-action-link project-action-primary">
+                <span>View Author Pull Requests</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+
+              <a href="https://github.com/S-AI-Projects/Security-101" target="_blank" rel="noopener noreferrer" class="project-action-link project-action-secondary">
+                <span>Upstream Course Repo</span>
+              </a>
+
+              <a href="https://github.com/LilacLoop-2707/Security-101" target="_blank" rel="noopener noreferrer" class="project-action-link project-action-secondary">
+                <span>Student Fork (LilacLoop-2707)</span>
+              </a>
+
+              <a href="../index.html#sai-contributions" class="project-action-link project-action-secondary">
+                <span>View 10 PRs Table</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Pagination -->
+      <div class="container">
+        <nav class="project-pagination-bar" aria-label="Project Navigation">
+          <a href="orbit.html" class="pagination-item prev">
+            <span class="pagination-label">← Previous Project</span>
+            <span class="pagination-title">Orbit</span>
+          </a>
+
+          <a href="personal-portfolio.html" class="pagination-item next">
+            <span class="pagination-label">Next Project →</span>
+            <span class="pagination-title">Personal Developer Portfolio</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-philosophy">"Simple in appearance. Strong in identity. Memorable in experience."</p>
+        <p class="footer-copy">Designed &amp; Built by <strong>Nehal Vyas</strong> • B.Tech CSE (AI/ML) • 2026</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html#home" class="footer-link">Home</a>
+        <a href="../index.html#projects" class="footer-link">Projects</a>
+        <a href="../index.html#contact" class="footer-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Scroll back to top of page" title="Back to Top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="../script.js"></script>
+</body>
+</html>
